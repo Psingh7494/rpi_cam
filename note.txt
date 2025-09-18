@@ -1,0 +1,1 @@
+when installing the picamera2 lib you need to use the following for a new conda env: sudo apt install python3-picamera2 --no-install-recommends
